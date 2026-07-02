@@ -30,6 +30,19 @@ a {
   color: transparent;
 }
 
+.brand-wordmark {
+  max-width: min(58vw, 29rem);
+  font-family: "Brush Script MT", "Segoe Script", "Lucida Handwriting", cursive;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: capitalize;
+  background: linear-gradient(135deg, #fff7d6 0%, #f5b400 46%, #ffffff 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-shadow: 0 8px 24px rgba(245, 180, 0, 0.2);
+}
+
 .premium-card {
   background:
     linear-gradient(145deg, rgba(255, 255, 255, 0.07), rgba(255, 255, 255, 0.02)),

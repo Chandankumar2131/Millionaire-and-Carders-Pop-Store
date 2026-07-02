@@ -15,11 +15,13 @@ const App = () => {
         <Contact />
       </main>
       <FloatingButtons />
-      <footer className="border-t border-white/10 bg-[#080808] px-5 py-8 text-center text-sm text-white/60">
-        <p className="font-semibold text-white">{siteData.brandName}</p>
-        <p className="mt-2">
+      <footer className="border-t border-[#d6a21d]/20 bg-[#080808] px-5 py-8 text-center text-sm text-white/72">
+        <div>
+          <p className="brand-wordmark mx-auto max-w-full text-2xl leading-tight sm:text-3xl">{siteData.brandName}</p>
+          <p className="mt-3 font-semibold">
           Copyright 2026 {siteData.shortName}. Made with love for BGMI players.
-        </p>
+          </p>
+        </div>
       </footer>
     </div>
   );

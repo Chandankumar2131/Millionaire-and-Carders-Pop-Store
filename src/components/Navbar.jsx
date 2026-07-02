@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
 import { FiMenu, FiX, FiZap } from "react-icons/fi";
-import logo from "../assets/logo.jpeg";
+import logo from "../assets/logo-small.jpg";
 import { siteData } from "../data/siteData";
 
 const navItems = [
@@ -24,9 +24,12 @@ const Navbar = () => {
           <img
             src={logo}
             alt="Millionaire and Carders Pop Store logo"
+            width="44"
+            height="44"
+            decoding="async"
             className="h-11 w-11 shrink-0 rounded-md border border-[#F5B400]/40 object-cover"
           />
-          <span className="truncate text-sm font-black uppercase leading-tight tracking-wide sm:text-base">
+          <span className="brand-wordmark truncate text-lg leading-tight sm:text-xl">
             {siteData.brandName}
           </span>
         </a>

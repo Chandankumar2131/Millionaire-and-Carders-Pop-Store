@@ -1,7 +1,8 @@
 import { motion } from "framer-motion";
 import { FiArrowRight, FiCheckCircle, FiHeadphones, FiShield, FiZap } from "react-icons/fi";
-import heroImage from "../assets/bgmi-hero.png";
-import logo from "../assets/logo.jpeg";
+import heroBlurImage from "../assets/bgmi-hero-blur.jpg";
+import heroImage from "../assets/bgmi-hero.jpg";
+import logo from "../assets/logo-small.jpg";
 import { siteData } from "../data/siteData";
 
 const stats = [
@@ -100,9 +101,22 @@ const Home = () => {
           className="relative"
         >
           <div className="hero-poster hero-media-box relative mx-auto w-full overflow-hidden rounded-xl p-2">
-            <img src={heroImage} alt="" className="absolute inset-0 h-full w-full scale-105 object-cover opacity-18 blur-2xl" />
+            <img
+              src={heroBlurImage}
+              alt=""
+              aria-hidden="true"
+              className="absolute inset-0 h-full w-full scale-105 object-cover opacity-18 blur-2xl"
+            />
             <div className="absolute inset-0 bg-gradient-to-t from-black/38 via-black/10 to-black/18" />
-            <img src={heroImage} alt="BGMI popularity promotion" className="relative z-10 h-full w-full object-contain" />
+            <img
+              src={heroImage}
+              alt="BGMI popularity promotion"
+              width="1536"
+              height="1024"
+              fetchPriority="high"
+              decoding="async"
+              className="relative z-10 h-full w-full object-contain"
+            />
             <div className="pointer-events-none absolute inset-0 z-20 rounded-xl ring-1 ring-[#b9850a]/35" />
           </div>
 
@@ -112,7 +126,15 @@ const Home = () => {
             className="relative z-30 mx-auto -mt-4 w-[min(92%,520px)] rounded-lg border border-white/10 bg-black/78 p-4 shadow-[0_20px_60px_rgba(0,0,0,0.34)] backdrop-blur-md"
           >
               <div className="flex items-center gap-3">
-                <img src={logo} alt="" className="h-11 w-11 rounded-md border border-[#b9850a]/35 object-cover" />
+                <img
+                  src={logo}
+                  alt=""
+                  width="44"
+                  height="44"
+                  loading="lazy"
+                  decoding="async"
+                  className="h-11 w-11 rounded-md border border-[#b9850a]/35 object-cover"
+                />
                 <div>
                   <p className="text-xs font-black uppercase tracking-wide text-[#d8a21b]">Popularity Delivered</p>
                   <p className="text-2xl font-black text-white">25,000,000+</p>
