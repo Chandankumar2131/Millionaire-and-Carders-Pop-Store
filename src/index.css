@@ -32,10 +32,10 @@ a {
 
 .brand-wordmark {
   max-width: min(58vw, 29rem);
-  font-family: "Brush Script MT", "Segoe Script", "Lucida Handwriting", cursive;
-  font-weight: 700;
+  font-family: "Times New Roman", Georgia, serif;
+  font-weight: 900;
   letter-spacing: 0;
-  text-transform: capitalize;
+  text-transform: none;
   background: linear-gradient(135deg, #fff7d6 0%, #f5b400 46%, #ffffff 100%);
   -webkit-background-clip: text;
   background-clip: text;

@@ -1,5 +1,6 @@
 export const siteData = {
   brandName: "Millionaire and Carders Pop Store",
+  brandDisplayName: "𝐌𝐈𝐋𝐋𝐈𝐎𝐍𝐀𝐈𝐑𝐄 𝐀𝐍𝐃 𝐂𝐀𝐑𝐃𝐄𝐑𝐒 𝐏𝐎𝐏 𝐒𝐓𝐎𝐑𝐄",
   shortName: "Millionaire Pop Store",
   tagline: "Fast, Safe & Trusted BGMI Popularity Service.",
 

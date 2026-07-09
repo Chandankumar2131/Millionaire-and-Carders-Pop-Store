@@ -30,7 +30,7 @@ const Navbar = () => {
             className="h-11 w-11 shrink-0 rounded-md border border-[#F5B400]/40 object-cover"
           />
           <span className="brand-wordmark truncate text-lg leading-tight sm:text-xl">
-            {siteData.brandName}
+            {siteData.brandDisplayName}
           </span>
         </a>
 
